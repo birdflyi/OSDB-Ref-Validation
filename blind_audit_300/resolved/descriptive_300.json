@@ -1,0 +1,104 @@
+{
+  "n": 300,
+  "dimensions": {
+    "judge_reference": {
+      "counts": {
+        "Y": 271,
+        "NA": 0,
+        "P": 0,
+        "N": 29,
+        "U": 0
+      },
+      "assert_n": 300,
+      "resolved_n": 300,
+      "precision": 0.9033333333333333,
+      "precision_ci": [
+        0.8646182980304888,
+        0.9318497051817107
+      ],
+      "abstention": null,
+      "abstention_ci": null
+    },
+    "judge_span": {
+      "counts": {
+        "Y": 238,
+        "NA": 29,
+        "P": 0,
+        "N": 33,
+        "U": 0
+      },
+      "assert_n": 271,
+      "resolved_n": 271,
+      "precision": 0.8782287822878229,
+      "precision_ci": [
+        0.8339206289575634,
+        0.9119639289240096
+      ],
+      "abstention": null,
+      "abstention_ci": null
+    },
+    "judge_type": {
+      "counts": {
+        "Y": 139,
+        "NA": 147,
+        "P": 12,
+        "N": 2,
+        "U": 0
+      },
+      "assert_n": 141,
+      "resolved_n": 153,
+      "precision": 0.9858156028368794,
+      "precision_ci": [
+        0.949760311092732,
+        0.9961014685072551
+      ],
+      "abstention": 0.0784313725490196,
+      "abstention_ci": [
+        0.04543306944853312,
+        0.13208031910342696
+      ]
+    },
+    "judge_entity": {
+      "counts": {
+        "Y": 109,
+        "NA": 147,
+        "P": 27,
+        "N": 16,
+        "U": 1
+      },
+      "assert_n": 125,
+      "resolved_n": 152,
+      "precision": 0.872,
+      "precision_ci": [
+        0.8021643758872008,
+        0.9196529711938044
+      ],
+      "abstention": 0.17763157894736842,
+      "abstention_ci": [
+        0.12504731833828087,
+        0.24610846561292393
+      ]
+    },
+    "judge_target_repo": {
+      "counts": {
+        "Y": 155,
+        "NA": 130,
+        "P": 4,
+        "N": 10,
+        "U": 1
+      },
+      "assert_n": 165,
+      "resolved_n": 169,
+      "precision": 0.9393939393939394,
+      "precision_ci": [
+        0.8920435648278318,
+        0.9667502469099996
+      ],
+      "abstention": 0.023668639053254437,
+      "abstention_ci": [
+        0.009241881068595196,
+        0.05926864239891652
+      ]
+    }
+  }
+}

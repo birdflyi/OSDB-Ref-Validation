@@ -1,0 +1,73 @@
+{
+  "run_id": "ccc262cc67b84a526c2bfbebac56af7819087619b2abe36edd8a48de60c82867",
+  "decisions": {
+    "C4-016": {
+      "confirmed": true,
+      "judge_reference": "Y",
+      "judge_span": "Y",
+      "judge_type": "N",
+      "judge_entity": "N",
+      "judge_target_repo": "NA",
+      "corrected_type": "Object",
+      "corrected_target": "",
+      "corrected_repo_id": "",
+      "corrected_repo_name": "",
+      "uncertainty_reason": "",
+      "notes": "PR #2121 审阅者清单 `[`@FerretDB/core`](https://github.com/orgs/FerretDB/teams/core)` 指向组织下属 Team 页面（14 类具体实体外，归保留兜底类 Object，无 14 类 exid 主键）；系统剥离后缀误断言为上级组织 Actor A_95204649，故判 Y/Y/N/N/NA，corrected_type=Object，corrected_target 留空以与全表 Object 无主键规范一致。",
+      "arbiter": "Lou Zehua (First Author & Lead Arbiter)",
+      "rationale": "A 与 B 五维判定（Y/Y/N/N/NA）及 corrected_type=Object 完全一致；采纳 OSDB-Ref Schema 规范将 Object 的 corrected_target 统一置空（原始 URL 已存于 tar_entity_match_text），并合并双方历史归档与权限隔离取证说明。",
+      "evidence": "Source PullRequestEvent 27476670607 (body@801); GH Archive 2023-03-02-10 event 27440444438 & 2023-03-08-13 event 27576246037 requested_teams[id=5957582, slug=core, org.id=95204649]; GitHub REST /orgs/FerretDB/teams/core HTTP 401/404 [A:E053,E666; B:E596,E602,E654]."
+    },
+    "C4-047": {
+      "confirmed": true,
+      "judge_reference": "Y",
+      "judge_span": "Y",
+      "judge_type": "NA",
+      "judge_entity": "NA",
+      "judge_target_repo": "NA",
+      "corrected_type": "",
+      "corrected_target": "",
+      "corrected_repo_id": "",
+      "corrected_repo_name": "",
+      "uncertainty_reason": "",
+      "notes": "Slack 永久链接路径 `/archives/C03H1K0PGKH/p1679063091901899` 已完整编码频道 ID（C03H1K0PGKH）与目标消息唯一微秒时间戳 ID（1679063091.901899）；查询参数 `cid` 重复频道号、`thread_ts` 提供外层父线程展开上下文，不改变该消息本身的唯一身份，按手册 §1.3 判 judge_span=Y。",
+      "arbiter": "Lou Zehua (First Author & Lead Arbiter)",
+      "rationale": "对照冻结手册 §1.3 区分标准：与截去查询参数后退化为空白公共入口且发生多对象碰撞的 SonarCloud/Prow/Shields 不同，本条路径已锁定全局唯一的 (channel_id, message_ts) 消息身份，故裁定 judge_span=Y（Y/Y/NA/NA/NA）。",
+      "evidence": "Source PullRequestEvent 27802714130 (neondatabase/neon PR #3843, body@32): full URL https://neondb.slack.com/archives/C03H1K0PGKH/p1679063091901899?thread_ts=1679056684.086089&cid=C03H1K0PGKH vs matched path locking channel C03H1K0PGKH and message p1679063091901899; Manual V3 §1.3."
+    },
+    "C4-072": {
+      "confirmed": true,
+      "judge_reference": "Y",
+      "judge_span": "Y",
+      "judge_type": "P",
+      "judge_entity": "U",
+      "judge_target_repo": "U",
+      "corrected_type": "Commit",
+      "corrected_target": "",
+      "corrected_repo_id": "",
+      "corrected_repo_name": "",
+      "uncertainty_reason": "EasyCLA 评论明确列出 PR #19763 受测提交 SHA `bbd2d784e268dd3278cdf8f571aa3a94e10639ae`（类型保守降级判 P -> Commit）；但评论后 67 秒即发生强推（PushEvent 30383151437），现时基仓 prestodb/presto(5349565) 与头仓 jingmeih/presto(535823663) 提交及比较接口均返回 HTTP 422/404，且评论前 30 秒的 PushEvent 30383136778 含 164 个提交却受限于事件载荷 20 条上限截断，达手册 §1.1 停止条件，无法在不猜测的前提下唯一证实当时归属仓号与复合主键。",
+      "notes": "双方独立回查 GH Archive 2023-07-12-21.json.gz 结论完全一致：PR #19763 EasyCLA 受测提交因 164 条推送数组 20 条截断及强推回收，确认类型 P(Commit)，主键与目标仓保留 U。",
+      "arbiter": "Lou Zehua (First Author & Lead Arbiter)",
+      "rationale": "A 与 B 五维判定（Y/Y/P/U/U）及独立 GH Archive 小时归档核查结论完全一致；严格满足手册 §1.1 推送载荷 20 条截断与强推不可达停止条件，不作猜测补键，确认保留 U。",
+      "evidence": "Source IssueCommentEvent 30383145798 (prestodb/presto#19763, body@2070); GitHub REST commits/compare on repo 5349565 & 535823663 HTTP 422/404 [B:E208,E212,E527,E622,E650-E653]; GH Archive 2023-07-12-21.json.gz PushEvent 30383136778 (size=164, commits_len=20) & PushEvent 30383151437 (size=168, commits_len=20) [B:E636]."
+    },
+    "C4-246": {
+      "confirmed": true,
+      "judge_reference": "Y",
+      "judge_span": "Y",
+      "judge_type": "N",
+      "judge_entity": "N",
+      "judge_target_repo": "NA",
+      "corrected_type": "Object",
+      "corrected_target": "",
+      "corrected_repo_id": "",
+      "corrected_repo_name": "",
+      "uncertainty_reason": "",
+      "notes": "PR #288 清单 `[Discussions](https://github.com/orgs/cloudberrydb/discussions)` 指向组织级讨论板块入口（14 类具体实体外，归保留兜底类 Object，无 14 类 exid 主键）；系统剥离后缀误断言为组织 Actor A_119398105（现改名 cloudberry-contrib），故判 Y/Y/N/N/NA，corrected_type=Object，corrected_target 留空。",
+      "arbiter": "Lou Zehua (First Author & Lead Arbiter)",
+      "rationale": "A 与 B 五维判定（Y/Y/N/N/NA）及 corrected_type=Object 完全一致；按 OSDB-Ref Schema 规范将 Object 的 corrected_target 统一置空，并合并双方关于组织改名与同期 GraphQL 历史讨论的取证说明。",
+      "evidence": "Source PullRequestEvent 33115336414 (cloudberrydb/cloudberrydb PR #288, body@2241); GitHub REST /user/119398105 -> cloudberry-contrib [A:E241; B:E586,E643,E655]; contemporary org discussions verified via GraphQL on apache/cloudberry (#20, #37, #188 created 2023-07..09)."
+    }
+  }
+}

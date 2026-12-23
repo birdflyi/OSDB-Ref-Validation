@@ -1,0 +1,41 @@
+% Insert in the manuscript where the table is to be numbered.
+\begin{table*}[htbp]
+\centering
+\caption{Independent agreement and adjudicated outcomes for the simple random sample of 200 extraction records.}
+\label{tab:ch4-audit}
+\begingroup\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\hline
+Dimension & Y & NA & P & N & U & Agreement (\%) & $\kappa$ \\
+\hline
+Reference & 181 & 0 & -- & 19 & 0 & 100.0 & 1.000 \\
+Span & 159 & 19 & -- & 22 & 0 & 99.5 & 0.986 \\
+Type & 75 & 119 & 4 & 2 & 0 & 100.0 & 1.000 \\
+Entity key & 66 & 119 & 4 & 10 & 1 & 100.0 & 1.000 \\
+Repository & 68 & 120 & 2 & 9 & 1 & 100.0 & 1.000 \\
+\hline
+\end{tabular*}
+\par\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\hline
+ & \multicolumn{2}{c}{Assertion precision} & \multicolumn{2}{c}{Conservative abstention} \\
+Dimension & Ratio & \% [95\% CI] & Ratio & \% [95\% CI] \\
+\hline
+Reference & 181/200 & 90.5 [85.6, 93.8] & -- & -- \\
+Span & 159/181 & 87.8 [82.3, 91.8] & -- & -- \\
+Type & 75/77 & 97.4 [91.0, 99.3] & 4/81 & 4.9 [1.9, 12.0] \\
+Entity key & 66/76 & 86.8 [77.4, 92.7] & 4/80 & 5.0 [2.0, 12.2] \\
+Repository & 68/77 & 88.3 [79.3, 93.7] & 2/79 & 2.5 [0.7, 8.8] \\
+\hline
+\end{tabular*}
+\par\smallskip\raggedright
+Observed agreement and unweighted Cohen's $\kappa$ use the two independent
+annotation sets before adjudication, with all permitted codes retained.
+Counts and ratios use adjudicated labels. Y and N denote correct and incorrect
+assertions, P denotes a conservative placeholder, NA denotes non-applicability,
+and U denotes insufficient evidence. Precision is $Y/(Y+N)$ and abstention
+is $P/(Y+N+P)$. Intervals are two-sided Wilson score intervals.
+A dash denotes a quantity that is undefined or inapplicable.\par
+\endgroup
+\end{table*}

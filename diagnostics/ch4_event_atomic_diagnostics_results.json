@@ -1,0 +1,808 @@
+{
+  "elapsed_seconds": 1153.622,
+  "d1_bundle_and_cooccurrence_summary": {
+    "n_files": 353,
+    "n_events": 3085114,
+    "n_rows": 12526961,
+    "n_ea_rows": 8777924,
+    "n_ref_rows": 3749037,
+    "n_ref_emitting_events": 942015,
+    "bundle_all_mean": 4.0605,
+    "bundle_all_median": 3.0,
+    "bundle_all_p90": 6.0,
+    "bundle_all_p99": 20.0,
+    "bundle_all_max": 2150,
+    "bundle_all_gini": 0.3751,
+    "share_rows_in_multirow_events_ge2": 96.37,
+    "share_rows_in_compound_events_ge5": 48.77,
+    "share_rows_in_burst_events_ge10": 21.51,
+    "bundle_ref_mean": 3.9798,
+    "bundle_ref_p90": 8.0,
+    "bundle_ref_p99": 31.0,
+    "bundle_ref_max": 2147,
+    "share_refs_in_multiref_events_ge2": 88.62,
+    "share_refs_in_multiref_events_ge5": 63.77,
+    "n_files_with_reference": 353
+  },
+  "d1_top_cooccurrence_lifts": [
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "GitHub_Service_External_Links",
+      "is_cross_type": true,
+      "observed_events": 75378,
+      "null_expected_events": 233870.96,
+      "lift": 0.322,
+      "z_score": -580.86
+    },
+    {
+      "cat_a": "Commit",
+      "cat_b": "PullRequest",
+      "is_cross_type": true,
+      "observed_events": 20011,
+      "null_expected_events": 94125.36,
+      "lift": 0.213,
+      "z_score": -449.69
+    },
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "GitHub_Files_FileChanges",
+      "is_cross_type": true,
+      "observed_events": 8672,
+      "null_expected_events": 77942.18,
+      "lift": 0.111,
+      "z_score": -423.21
+    },
+    {
+      "cat_a": "Actor",
+      "cat_b": "GitHub_Service_External_Links",
+      "is_cross_type": true,
+      "observed_events": 96526,
+      "null_expected_events": 191162.32,
+      "lift": 0.505,
+      "z_score": -411.33
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "GitHub_Service_External_Links",
+      "is_cross_type": true,
+      "observed_events": 49737,
+      "null_expected_events": 135564.84,
+      "lift": 0.367,
+      "z_score": -403.67
+    },
+    {
+      "cat_a": "Actor",
+      "cat_b": "PullRequest",
+      "is_cross_type": true,
+      "observed_events": 51728,
+      "null_expected_events": 137069.92,
+      "lift": 0.377,
+      "z_score": -390.76
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "Actor",
+      "is_cross_type": true,
+      "observed_events": 17589,
+      "null_expected_events": 86126.58,
+      "lift": 0.204,
+      "z_score": -357.96
+    },
+    {
+      "cat_a": "Actor",
+      "cat_b": "GitHub_Files_FileChanges",
+      "is_cross_type": true,
+      "observed_events": 14491,
+      "null_expected_events": 67472.1,
+      "lift": 0.215,
+      "z_score": -320.38
+    },
+    {
+      "cat_a": "GitHub_Service_External_Links",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 9088,
+      "null_expected_events": 47720.32,
+      "lift": 0.19,
+      "z_score": -315.54
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "PullRequest",
+      "is_cross_type": true,
+      "observed_events": 46846,
+      "null_expected_events": 100443.34,
+      "lift": 0.466,
+      "z_score": -289.17
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "Commit",
+      "is_cross_type": true,
+      "observed_events": 22223,
+      "null_expected_events": 61561.74,
+      "lift": 0.361,
+      "z_score": -281.06
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "GitHub_Files_FileChanges",
+      "is_cross_type": true,
+      "observed_events": 14363,
+      "null_expected_events": 51834.76,
+      "lift": 0.277,
+      "z_score": -258.53
+    },
+    {
+      "cat_a": "GitHub_Service_External_Links",
+      "cat_b": "GitHub_GenSer_Other_Links",
+      "is_cross_type": true,
+      "observed_events": 7959,
+      "null_expected_events": 41014.1,
+      "lift": 0.194,
+      "z_score": -251.17
+    },
+    {
+      "cat_a": "GitHub_Files_FileChanges",
+      "cat_b": "GitHub_Service_External_Links",
+      "is_cross_type": true,
+      "observed_events": 60919,
+      "null_expected_events": 103258.44,
+      "lift": 0.59,
+      "z_score": -247.35
+    },
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 7777,
+      "null_expected_events": 37329.72,
+      "lift": 0.208,
+      "z_score": -223.87
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 2205,
+      "null_expected_events": 25903.96,
+      "lift": 0.085,
+      "z_score": -206.7
+    },
+    {
+      "cat_a": "Actor",
+      "cat_b": "Commit",
+      "is_cross_type": true,
+      "observed_events": 45192,
+      "null_expected_events": 80912.22,
+      "lift": 0.559,
+      "z_score": -206.15
+    },
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "GitHub_GenSer_Other_Links",
+      "is_cross_type": true,
+      "observed_events": 9071,
+      "null_expected_events": 32205.94,
+      "lift": 0.282,
+      "z_score": -200.79
+    },
+    {
+      "cat_a": "GitHub_Files_FileChanges",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 3574,
+      "null_expected_events": 21199.26,
+      "lift": 0.169,
+      "z_score": -194.2
+    },
+    {
+      "cat_a": "Actor",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 9005,
+      "null_expected_events": 32797.26,
+      "lift": 0.275,
+      "z_score": -191.56
+    },
+    {
+      "cat_a": "Commit",
+      "cat_b": "Branch_Tag_GHDir",
+      "is_cross_type": true,
+      "observed_events": 21269,
+      "null_expected_events": 9431.2,
+      "lift": 2.255,
+      "z_score": 188.94
+    },
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "GitHub_Other_Service",
+      "is_cross_type": true,
+      "observed_events": 2495,
+      "null_expected_events": 18248.64,
+      "lift": 0.137,
+      "z_score": -179.46
+    },
+    {
+      "cat_a": "PullRequest",
+      "cat_b": "Branch_Tag_GHDir",
+      "is_cross_type": true,
+      "observed_events": 326,
+      "null_expected_events": 13779.92,
+      "lift": 0.024,
+      "z_score": -178.16
+    },
+    {
+      "cat_a": "Issue",
+      "cat_b": "GitHub_GenSer_Other_Links",
+      "is_cross_type": true,
+      "observed_events": 3764,
+      "null_expected_events": 22488.42,
+      "lift": 0.167,
+      "z_score": -177.64
+    },
+    {
+      "cat_a": "Commit",
+      "cat_b": "Repo",
+      "is_cross_type": true,
+      "observed_events": 3720,
+      "null_expected_events": 24629.12,
+      "lift": 0.151,
+      "z_score": -176.76
+    }
+  ],
+  "d2_structural_perturbation": [
+    {
+      "budget_p": 0.01,
+      "target_drop_rows": 125270,
+      "mean_actual_drop_rows": 125270.0,
+      "regime": "Edge-Uniform",
+      "accountability_2hop_retention_pct": 98.122,
+      "accountability_2hop_sd": 0.029,
+      "co_contextual_pair_survival_pct": 98.025,
+      "co_contextual_pair_sd": 0.042,
+      "frankenstein_partial_event_mutilation_pct": 4.367
+    },
+    {
+      "budget_p": 0.01,
+      "target_drop_rows": 125270,
+      "mean_actual_drop_rows": 125273.3,
+      "regime": "Event-Uniform",
+      "accountability_2hop_retention_pct": 98.999,
+      "accountability_2hop_sd": 0.021,
+      "co_contextual_pair_survival_pct": 99.247,
+      "co_contextual_pair_sd": 0.312,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.01,
+      "target_drop_rows": 125270,
+      "mean_actual_drop_rows": 125257.9,
+      "regime": "Event-Burst",
+      "accountability_2hop_retention_pct": 96.856,
+      "accountability_2hop_sd": 0.01,
+      "co_contextual_pair_survival_pct": 47.964,
+      "co_contextual_pair_sd": 0.944,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.05,
+      "target_drop_rows": 626348,
+      "mean_actual_drop_rows": 626348.0,
+      "regime": "Edge-Uniform",
+      "accountability_2hop_retention_pct": 90.803,
+      "accountability_2hop_sd": 0.075,
+      "co_contextual_pair_survival_pct": 90.267,
+      "co_contextual_pair_sd": 0.098,
+      "frankenstein_partial_event_mutilation_pct": 19.328
+    },
+    {
+      "budget_p": 0.05,
+      "target_drop_rows": 626348,
+      "mean_actual_drop_rows": 626347.2,
+      "regime": "Event-Uniform",
+      "accountability_2hop_retention_pct": 94.99,
+      "accountability_2hop_sd": 0.063,
+      "co_contextual_pair_survival_pct": 94.88,
+      "co_contextual_pair_sd": 2.324,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.05,
+      "target_drop_rows": 626348,
+      "mean_actual_drop_rows": 626344.8,
+      "regime": "Event-Burst",
+      "accountability_2hop_retention_pct": 86.165,
+      "accountability_2hop_sd": 0.017,
+      "co_contextual_pair_survival_pct": 22.055,
+      "co_contextual_pair_sd": 0.099,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.1,
+      "target_drop_rows": 1252696,
+      "mean_actual_drop_rows": 1252696.0,
+      "regime": "Edge-Uniform",
+      "accountability_2hop_retention_pct": 82.029,
+      "accountability_2hop_sd": 0.093,
+      "co_contextual_pair_survival_pct": 80.982,
+      "co_contextual_pair_sd": 0.126,
+      "frankenstein_partial_event_mutilation_pct": 34.361
+    },
+    {
+      "budget_p": 0.1,
+      "target_drop_rows": 1252696,
+      "mean_actual_drop_rows": 1252715.5,
+      "regime": "Event-Uniform",
+      "accountability_2hop_retention_pct": 89.993,
+      "accountability_2hop_sd": 0.068,
+      "co_contextual_pair_survival_pct": 89.952,
+      "co_contextual_pair_sd": 1.992,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.1,
+      "target_drop_rows": 1252696,
+      "mean_actual_drop_rows": 1252696.0,
+      "regime": "Event-Burst",
+      "accountability_2hop_retention_pct": 74.755,
+      "accountability_2hop_sd": 0.026,
+      "co_contextual_pair_survival_pct": 13.897,
+      "co_contextual_pair_sd": 0.038,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.2,
+      "target_drop_rows": 2505392,
+      "mean_actual_drop_rows": 2505392.0,
+      "regime": "Edge-Uniform",
+      "accountability_2hop_retention_pct": 65.69,
+      "accountability_2hop_sd": 0.061,
+      "co_contextual_pair_survival_pct": 63.977,
+      "co_contextual_pair_sd": 0.154,
+      "frankenstein_partial_event_mutilation_pct": 56.527
+    },
+    {
+      "budget_p": 0.2,
+      "target_drop_rows": 2505392,
+      "mean_actual_drop_rows": 2505391.5,
+      "regime": "Event-Uniform",
+      "accountability_2hop_retention_pct": 80.01,
+      "accountability_2hop_sd": 0.077,
+      "co_contextual_pair_survival_pct": 79.762,
+      "co_contextual_pair_sd": 2.921,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    },
+    {
+      "budget_p": 0.2,
+      "target_drop_rows": 2505392,
+      "mean_actual_drop_rows": 2505391.7,
+      "regime": "Event-Burst",
+      "accountability_2hop_retention_pct": 55.869,
+      "accountability_2hop_sd": 0.022,
+      "co_contextual_pair_survival_pct": 6.608,
+      "co_contextual_pair_sd": 0.019,
+      "frankenstein_partial_event_mutilation_pct": 0.0
+    }
+  ],
+  "d3_temporal_perturbation": [
+    {
+      "budget_p": 0.01,
+      "regime": "Edge-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 0.4523,
+      "desynchronized_multirow_events_pct": 4.369,
+      "cascading_violation_cluster_p99": 1.0,
+      "cascading_violation_cluster_max": 2.0
+    },
+    {
+      "budget_p": 0.01,
+      "regime": "Event-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 0.4593,
+      "desynchronized_multirow_events_pct": 0.0,
+      "cascading_violation_cluster_p99": 22.41,
+      "cascading_violation_cluster_max": 926.3
+    },
+    {
+      "budget_p": 0.05,
+      "regime": "Edge-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 2.2632,
+      "desynchronized_multirow_events_pct": 19.36,
+      "cascading_violation_cluster_p99": 1.0,
+      "cascading_violation_cluster_max": 2.0
+    },
+    {
+      "budget_p": 0.05,
+      "regime": "Event-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 2.2785,
+      "desynchronized_multirow_events_pct": 0.0,
+      "cascading_violation_cluster_p99": 22.44,
+      "cascading_violation_cluster_max": 1296.1
+    },
+    {
+      "budget_p": 0.1,
+      "regime": "Edge-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 4.5262,
+      "desynchronized_multirow_events_pct": 34.48,
+      "cascading_violation_cluster_p99": 1.0,
+      "cascading_violation_cluster_max": 2.0
+    },
+    {
+      "budget_p": 0.1,
+      "regime": "Event-Time-Swap",
+      "causal_checkable_rows": 9267544,
+      "excess_causal_violation_pct": 4.5389,
+      "desynchronized_multirow_events_pct": 0.0,
+      "cascading_violation_cluster_p99": 22.33,
+      "cascading_violation_cluster_max": 1271.8
+    }
+  ],
+  "top_repositories_dual_family": [
+    {
+      "file": "cockroachdb_cockroach_2023.csv",
+      "distinct_events": 209797,
+      "ref_emitting_events": 110010,
+      "total_rows": 1223887,
+      "event_action_rows": 617574,
+      "reference_rows": 606313,
+      "real_entity_key_refs": 301134
+    },
+    {
+      "file": "pingcap_tidb_2023.csv",
+      "distinct_events": 167930,
+      "ref_emitting_events": 97351,
+      "total_rows": 1087237,
+      "event_action_rows": 498101,
+      "reference_rows": 589136,
+      "real_entity_key_refs": 187302
+    },
+    {
+      "file": "opensearch-project_OpenSearch_2023.csv",
+      "distinct_events": 84265,
+      "ref_emitting_events": 41434,
+      "total_rows": 413337,
+      "event_action_rows": 241074,
+      "reference_rows": 172263,
+      "real_entity_key_refs": 97767
+    },
+    {
+      "file": "risingwavelabs_risingwave_2023.csv",
+      "distinct_events": 91169,
+      "ref_emitting_events": 27333,
+      "total_rows": 427290,
+      "event_action_rows": 270724,
+      "reference_rows": 156566,
+      "real_entity_key_refs": 95910
+    },
+    {
+      "file": "vitessio_vitess_2023.csv",
+      "distinct_events": 30533,
+      "ref_emitting_events": 8500,
+      "total_rows": 192090,
+      "event_action_rows": 87577,
+      "reference_rows": 104513,
+      "real_entity_key_refs": 42995
+    },
+    {
+      "file": "apple_foundationdb_2023.csv",
+      "distinct_events": 51124,
+      "ref_emitting_events": 34689,
+      "total_rows": 251952,
+      "event_action_rows": 149881,
+      "reference_rows": 102071,
+      "real_entity_key_refs": 36527
+    },
+    {
+      "file": "milvus-io_milvus_2023.csv",
+      "distinct_events": 84966,
+      "ref_emitting_events": 40289,
+      "total_rows": 337916,
+      "event_action_rows": 236738,
+      "reference_rows": 101178,
+      "real_entity_key_refs": 35289
+    },
+    {
+      "file": "apache_hive_2023.csv",
+      "distinct_events": 19650,
+      "ref_emitting_events": 6605,
+      "total_rows": 142857,
+      "event_action_rows": 55048,
+      "reference_rows": 87809,
+      "real_entity_key_refs": 2967
+    },
+    {
+      "file": "ClickHouse_ClickHouse_2023.csv",
+      "distinct_events": 115128,
+      "ref_emitting_events": 34696,
+      "total_rows": 416498,
+      "event_action_rows": 339861,
+      "reference_rows": 76637,
+      "real_entity_key_refs": 57897
+    },
+    {
+      "file": "grafana_mimir_2023.csv",
+      "distinct_events": 38872,
+      "ref_emitting_events": 11018,
+      "total_rows": 187853,
+      "event_action_rows": 117461,
+      "reference_rows": 70392,
+      "real_entity_key_refs": 50228
+    },
+    {
+      "file": "neondatabase_neon_2023.csv",
+      "distinct_events": 47164,
+      "ref_emitting_events": 10829,
+      "total_rows": 197178,
+      "event_action_rows": 129913,
+      "reference_rows": 67265,
+      "real_entity_key_refs": 35856
+    },
+    {
+      "file": "apache_iotdb_2023.csv",
+      "distinct_events": 23668,
+      "ref_emitting_events": 6097,
+      "total_rows": 141155,
+      "event_action_rows": 75899,
+      "reference_rows": 65256,
+      "real_entity_key_refs": 9959
+    },
+    {
+      "file": "apache_spark_2023.csv",
+      "distinct_events": 85730,
+      "ref_emitting_events": 22456,
+      "total_rows": 288662,
+      "event_action_rows": 234666,
+      "reference_rows": 53996,
+      "real_entity_key_refs": 33879
+    },
+    {
+      "file": "elastic_elasticsearch_2023.csv",
+      "distinct_events": 103638,
+      "ref_emitting_events": 29083,
+      "total_rows": 358158,
+      "event_action_rows": 305337,
+      "reference_rows": 52821,
+      "real_entity_key_refs": 40728
+    },
+    {
+      "file": "facebookincubator_velox_2023.csv",
+      "distinct_events": 69027,
+      "ref_emitting_events": 30227,
+      "total_rows": 242929,
+      "event_action_rows": 190287,
+      "reference_rows": 52642,
+      "real_entity_key_refs": 31229
+    },
+    {
+      "file": "apache_doris_2023.csv",
+      "distinct_events": 166371,
+      "ref_emitting_events": 29075,
+      "total_rows": 560917,
+      "event_action_rows": 508948,
+      "reference_rows": 51969,
+      "real_entity_key_refs": 20380
+    },
+    {
+      "file": "datafuselabs_databend_2023.csv",
+      "distinct_events": 38880,
+      "ref_emitting_events": 15839,
+      "total_rows": 160172,
+      "event_action_rows": 113784,
+      "reference_rows": 46388,
+      "real_entity_key_refs": 20400
+    },
+    {
+      "file": "pubkey_rxdb_2023.csv",
+      "distinct_events": 16269,
+      "ref_emitting_events": 4100,
+      "total_rows": 98728,
+      "event_action_rows": 55265,
+      "reference_rows": 43463,
+      "real_entity_key_refs": 5082
+    },
+    {
+      "file": "arangodb_arangodb_2023.csv",
+      "distinct_events": 33981,
+      "ref_emitting_events": 7516,
+      "total_rows": 153012,
+      "event_action_rows": 110010,
+      "reference_rows": 43002,
+      "real_entity_key_refs": 29639
+    },
+    {
+      "file": "apache_hbase_2023.csv",
+      "distinct_events": 12828,
+      "ref_emitting_events": 7151,
+      "total_rows": 81017,
+      "event_action_rows": 39051,
+      "reference_rows": 41966,
+      "real_entity_key_refs": 17342
+    }
+  ],
+  "top_repositories_by_total_rows": [
+    {
+      "file": "cockroachdb_cockroach_2023.csv",
+      "distinct_events": 209797,
+      "ref_emitting_events": 110010,
+      "total_rows": 1223887,
+      "event_action_rows": 617574,
+      "reference_rows": 606313,
+      "real_entity_key_refs": 301134
+    },
+    {
+      "file": "pingcap_tidb_2023.csv",
+      "distinct_events": 167930,
+      "ref_emitting_events": 97351,
+      "total_rows": 1087237,
+      "event_action_rows": 498101,
+      "reference_rows": 589136,
+      "real_entity_key_refs": 187302
+    },
+    {
+      "file": "apache_doris_2023.csv",
+      "distinct_events": 166371,
+      "ref_emitting_events": 29075,
+      "total_rows": 560917,
+      "event_action_rows": 508948,
+      "reference_rows": 51969,
+      "real_entity_key_refs": 20380
+    },
+    {
+      "file": "risingwavelabs_risingwave_2023.csv",
+      "distinct_events": 91169,
+      "ref_emitting_events": 27333,
+      "total_rows": 427290,
+      "event_action_rows": 270724,
+      "reference_rows": 156566,
+      "real_entity_key_refs": 95910
+    },
+    {
+      "file": "ClickHouse_ClickHouse_2023.csv",
+      "distinct_events": 115128,
+      "ref_emitting_events": 34696,
+      "total_rows": 416498,
+      "event_action_rows": 339861,
+      "reference_rows": 76637,
+      "real_entity_key_refs": 57897
+    },
+    {
+      "file": "opensearch-project_OpenSearch_2023.csv",
+      "distinct_events": 84265,
+      "ref_emitting_events": 41434,
+      "total_rows": 413337,
+      "event_action_rows": 241074,
+      "reference_rows": 172263,
+      "real_entity_key_refs": 97767
+    },
+    {
+      "file": "elastic_elasticsearch_2023.csv",
+      "distinct_events": 103638,
+      "ref_emitting_events": 29083,
+      "total_rows": 358158,
+      "event_action_rows": 305337,
+      "reference_rows": 52821,
+      "real_entity_key_refs": 40728
+    },
+    {
+      "file": "milvus-io_milvus_2023.csv",
+      "distinct_events": 84966,
+      "ref_emitting_events": 40289,
+      "total_rows": 337916,
+      "event_action_rows": 236738,
+      "reference_rows": 101178,
+      "real_entity_key_refs": 35289
+    },
+    {
+      "file": "apache_spark_2023.csv",
+      "distinct_events": 85730,
+      "ref_emitting_events": 22456,
+      "total_rows": 288662,
+      "event_action_rows": 234666,
+      "reference_rows": 53996,
+      "real_entity_key_refs": 33879
+    },
+    {
+      "file": "apple_foundationdb_2023.csv",
+      "distinct_events": 51124,
+      "ref_emitting_events": 34689,
+      "total_rows": 251952,
+      "event_action_rows": 149881,
+      "reference_rows": 102071,
+      "real_entity_key_refs": 36527
+    },
+    {
+      "file": "facebookincubator_velox_2023.csv",
+      "distinct_events": 69027,
+      "ref_emitting_events": 30227,
+      "total_rows": 242929,
+      "event_action_rows": 190287,
+      "reference_rows": 52642,
+      "real_entity_key_refs": 31229
+    },
+    {
+      "file": "neondatabase_neon_2023.csv",
+      "distinct_events": 47164,
+      "ref_emitting_events": 10829,
+      "total_rows": 197178,
+      "event_action_rows": 129913,
+      "reference_rows": 67265,
+      "real_entity_key_refs": 35856
+    },
+    {
+      "file": "vitessio_vitess_2023.csv",
+      "distinct_events": 30533,
+      "ref_emitting_events": 8500,
+      "total_rows": 192090,
+      "event_action_rows": 87577,
+      "reference_rows": 104513,
+      "real_entity_key_refs": 42995
+    },
+    {
+      "file": "grafana_mimir_2023.csv",
+      "distinct_events": 38872,
+      "ref_emitting_events": 11018,
+      "total_rows": 187853,
+      "event_action_rows": 117461,
+      "reference_rows": 70392,
+      "real_entity_key_refs": 50228
+    },
+    {
+      "file": "trinodb_trino_2023.csv",
+      "distinct_events": 61900,
+      "ref_emitting_events": 11079,
+      "total_rows": 186478,
+      "event_action_rows": 169949,
+      "reference_rows": 16529,
+      "real_entity_key_refs": 10679
+    },
+    {
+      "file": "datafuselabs_databend_2023.csv",
+      "distinct_events": 38880,
+      "ref_emitting_events": 15839,
+      "total_rows": 160172,
+      "event_action_rows": 113784,
+      "reference_rows": 46388,
+      "real_entity_key_refs": 20400
+    },
+    {
+      "file": "taosdata_TDengine_2023.csv",
+      "distinct_events": 36206,
+      "ref_emitting_events": 5963,
+      "total_rows": 156809,
+      "event_action_rows": 116778,
+      "reference_rows": 40031,
+      "real_entity_key_refs": 37498
+    },
+    {
+      "file": "arangodb_arangodb_2023.csv",
+      "distinct_events": 33981,
+      "ref_emitting_events": 7516,
+      "total_rows": 153012,
+      "event_action_rows": 110010,
+      "reference_rows": 43002,
+      "real_entity_key_refs": 29639
+    },
+    {
+      "file": "matrixorigin_matrixone_2023.csv",
+      "distinct_events": 40335,
+      "ref_emitting_events": 12853,
+      "total_rows": 150477,
+      "event_action_rows": 123317,
+      "reference_rows": 27160,
+      "real_entity_key_refs": 20427
+    },
+    {
+      "file": "apache_hive_2023.csv",
+      "distinct_events": 19650,
+      "ref_emitting_events": 6605,
+      "total_rows": 142857,
+      "event_action_rows": 55048,
+      "reference_rows": 87809,
+      "real_entity_key_refs": 2967
+    }
+  ]
+}

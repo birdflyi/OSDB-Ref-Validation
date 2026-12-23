@@ -1,0 +1,6016 @@
+[
+  {
+    "sample_id": "C4-001",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-002",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-003",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-004",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-005",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-006",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-007",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-008",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  {
+    "sample_id": "C4-009",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-010",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-011",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-012",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-013",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-014",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-015",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-016",
+    "judge_differences": [],
+    "correction_differences": [
+      "corrected_target"
+    ],
+    "flags": [
+      "更正值不一致"
+    ],
+    "a": [
+      "Y",
+      "Y",
+      "N",
+      "N",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "N",
+      "N",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-017",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-018",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-019",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-020",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-021",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-022",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-023",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-024",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-025",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-026",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-027",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-028",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-029",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-030",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-031",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-032",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-033",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-034",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-035",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-036",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-037",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-038",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-039",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-040",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-041",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  {
+    "sample_id": "C4-042",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-043",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-044",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-045",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-046",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-047",
+    "judge_differences": [
+      "judge_span"
+    ],
+    "correction_differences": [],
+    "flags": [
+      "五维判定不一致"
+    ],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-048",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-049",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-050",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-051",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-052",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-053",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-054",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-055",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-056",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-057",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-058",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-059",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-060",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-061",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-062",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-063",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-064",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-065",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-066",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-067",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-068",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-069",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-070",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-071",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-072",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [
+      "存在 U，复核证据或确认保留"
+    ],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "U",
+      "U"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "U",
+      "U"
+    ]
+  },
+  {
+    "sample_id": "C4-073",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-074",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-075",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-076",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-077",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-078",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-079",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-080",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-081",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-082",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-083",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-084",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-085",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-086",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-087",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-088",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-089",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-090",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-091",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-092",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-093",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-094",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-095",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-096",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-097",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-098",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-099",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-100",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-101",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-102",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-103",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-104",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-105",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-106",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-107",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-108",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-109",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-110",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-111",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-112",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-113",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-114",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-115",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-116",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-117",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-118",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-119",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-120",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-121",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-122",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-123",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-124",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-125",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-126",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-127",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-128",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-129",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-130",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-131",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-132",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-133",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-134",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-135",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-136",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-137",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-138",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-139",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-140",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-141",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-142",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-143",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-144",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-145",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-146",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-147",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-148",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-149",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-150",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-151",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-152",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-153",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-154",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-155",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-156",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-157",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-158",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-159",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-160",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-161",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-162",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-163",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-164",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-165",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-166",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  {
+    "sample_id": "C4-167",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-168",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-169",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-170",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-171",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-172",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-173",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-174",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-175",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-176",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "P",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-177",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-178",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-179",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-180",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-181",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-182",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-183",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-184",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-185",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-186",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-187",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-188",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-189",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-190",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-191",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-192",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-193",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-194",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-195",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-196",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-197",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-198",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-199",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-200",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-201",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-202",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-203",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-204",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-205",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-206",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-207",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-208",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-209",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-210",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-211",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-212",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-213",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-214",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-215",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-216",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-217",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-218",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-219",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-220",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-221",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-222",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-223",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-224",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-225",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-226",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-227",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-228",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-229",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-230",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-231",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  {
+    "sample_id": "C4-232",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-233",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-234",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-235",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-236",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-237",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-238",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-239",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-240",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-241",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-242",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-243",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-244",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-245",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-246",
+    "judge_differences": [],
+    "correction_differences": [
+      "corrected_target"
+    ],
+    "flags": [
+      "更正值不一致"
+    ],
+    "a": [
+      "Y",
+      "Y",
+      "N",
+      "N",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "N",
+      "N",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-247",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-248",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-249",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-250",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-251",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-252",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-253",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-254",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-255",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-256",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "N",
+      "NA",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-257",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-258",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-259",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "Y",
+      "N",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-260",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "P",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-261",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-262",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-263",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-264",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-265",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-266",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-267",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-268",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-269",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-270",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-271",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-272",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-273",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-274",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-275",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "N",
+      "N"
+    ]
+  },
+  {
+    "sample_id": "C4-276",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-277",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-278",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-279",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-280",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-281",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-282",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-283",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-284",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-285",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-286",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-287",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-288",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-289",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-290",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-291",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-292",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-293",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-294",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-295",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-296",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-297",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "b": [
+      "Y",
+      "N",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  },
+  {
+    "sample_id": "C4-298",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-299",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "sample_id": "C4-300",
+    "judge_differences": [],
+    "correction_differences": [],
+    "flags": [],
+    "a": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ],
+    "b": [
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  }
+]

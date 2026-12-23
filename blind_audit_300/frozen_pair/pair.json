@@ -1,0 +1,127 @@
+{
+  "run_id": "ccc262cc67b84a526c2bfbebac56af7819087619b2abe36edd8a48de60c82867",
+  "schema": "CH4-v2.1-V3-table7-1",
+  "blank": "3d47f18a449636bc99ef73b14d8acb508c8470babae719e1f4861ad9bebefd2a",
+  "manual": "bedb34e35ad17d0f61709f4318b2b0dfe80a459fd705fde63837c8ed48e60b46",
+  "a": "34ac18c8a37157e2ff7b9145ec6d5e6a21166b393682460466d87b73021434c7",
+  "b": "979b82c62193e78e842aa279c79e907d49361d4be2fc8b4cf05fb1696d4d2121",
+  "a_triage": "996b1449c730dc2ec90c0dd576611f080fe38de67ab405d9ac0a892661e6b747",
+  "b_triage": "9c06168847de68ae8b597db654b4adc231565652c22310d1428d48e3e9a5096d",
+  "a_repo": {
+    "C4-008": {
+      "corrected_repo_id": "719724880",
+      "corrected_repo_name": "kevinmingtarja/ClickHouse"
+    },
+    "C4-011": {
+      "corrected_repo_id": "542413372",
+      "corrected_repo_name": "ti-chi-bot/tidb"
+    },
+    "C4-041": {
+      "corrected_repo_id": "270506931",
+      "corrected_repo_name": "JmPotato/tidb"
+    },
+    "C4-043": {
+      "corrected_repo_id": "335102137",
+      "corrected_repo_name": "halfprice/foundationdb"
+    },
+    "C4-057": {
+      "corrected_repo_id": "317755107",
+      "corrected_repo_name": "GMHDBJD/tidb"
+    },
+    "C4-081": {
+      "corrected_repo_id": "542413372",
+      "corrected_repo_name": "ti-chi-bot/tidb"
+    },
+    "C4-090": {
+      "corrected_repo_id": "398164186",
+      "corrected_repo_name": "Defined2014/tidb"
+    },
+    "C4-095": {
+      "corrected_repo_id": "660518052",
+      "corrected_repo_name": "KeeProMise/incubator-hugegraph"
+    },
+    "C4-144": {
+      "corrected_repo_id": "",
+      "corrected_repo_name": ""
+    },
+    "C4-166": {
+      "corrected_repo_id": "94083072",
+      "corrected_repo_name": "hawkingrei/tidb"
+    },
+    "C4-231": {
+      "corrected_repo_id": "257485422",
+      "corrected_repo_name": "vitejs/vite"
+    },
+    "C4-266": {
+      "corrected_repo_id": "504689230",
+      "corrected_repo_name": "sfc-gh-zhzhang/foundationdb"
+    },
+    "C4-273": {
+      "corrected_repo_id": "503239739",
+      "corrected_repo_name": "xzhangxian1008/tidb"
+    },
+    "C4-275": {
+      "corrected_repo_id": "366186609",
+      "corrected_repo_name": "mch2/OpenSearch"
+    }
+  },
+  "b_repo": {
+    "C4-008": {
+      "corrected_repo_id": "719724880",
+      "corrected_repo_name": "kevinmingtarja/ClickHouse"
+    },
+    "C4-011": {
+      "corrected_repo_id": "542413372",
+      "corrected_repo_name": "ti-chi-bot/tidb"
+    },
+    "C4-041": {
+      "corrected_repo_id": "270506931",
+      "corrected_repo_name": "JmPotato/tidb"
+    },
+    "C4-043": {
+      "corrected_repo_id": "335102137",
+      "corrected_repo_name": "halfprice/foundationdb"
+    },
+    "C4-057": {
+      "corrected_repo_id": "317755107",
+      "corrected_repo_name": "GMHDBJD/tidb"
+    },
+    "C4-081": {
+      "corrected_repo_id": "542413372",
+      "corrected_repo_name": "ti-chi-bot/tidb"
+    },
+    "C4-090": {
+      "corrected_repo_id": "398164186",
+      "corrected_repo_name": "Defined2014/tidb"
+    },
+    "C4-095": {
+      "corrected_repo_id": "660518052",
+      "corrected_repo_name": "KeeProMise/incubator-hugegraph"
+    },
+    "C4-144": {
+      "corrected_repo_id": "",
+      "corrected_repo_name": ""
+    },
+    "C4-166": {
+      "corrected_repo_id": "94083072",
+      "corrected_repo_name": "hawkingrei/tidb"
+    },
+    "C4-231": {
+      "corrected_repo_id": "257485422",
+      "corrected_repo_name": "vitejs/vite"
+    },
+    "C4-266": {
+      "corrected_repo_id": "504689230",
+      "corrected_repo_name": "sfc-gh-zhzhang/foundationdb"
+    },
+    "C4-273": {
+      "corrected_repo_id": "503239739",
+      "corrected_repo_name": "xzhangxian1008/tidb"
+    },
+    "C4-275": {
+      "corrected_repo_id": "366186609",
+      "corrected_repo_name": "mch2/OpenSearch"
+    }
+  },
+  "salt": "57049126768c3532b8193b5939ba814c"
+}

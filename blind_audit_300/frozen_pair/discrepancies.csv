@@ -1,0 +1,5 @@
+﻿"sample_id","differences","corrections","flags","A_labels","B_labels"
+"C4-016","","corrected_target","更正值不一致","Y / Y / N / N / NA","Y / Y / N / N / NA"
+"C4-047","judge_span","","五维判定不一致","Y / Y / NA / NA / NA","Y / N / NA / NA / NA"
+"C4-072","","","存在 U，复核证据或确认保留","Y / Y / P / U / U","Y / Y / P / U / U"
+"C4-246","","corrected_target","更正值不一致","Y / Y / N / N / NA","Y / Y / N / N / NA"

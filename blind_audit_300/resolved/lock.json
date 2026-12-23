@@ -1,0 +1,10 @@
+{
+  "run_id": "ccc262cc67b84a526c2bfbebac56af7819087619b2abe36edd8a48de60c82867",
+  "n_reviewed": 4,
+  "sha256": {
+    "consensus.csv": "765b7d99429414854f2a6a07dae85e0b71fe9759a071f21c4e78f59da01399ca",
+    "decisions.json": "cc5a98035e5f7fb5b7a992167b4cd01132ffae1a6f82906ef1b4c039b0b5ddb4",
+    "adjudication_log.json": "a7629aa4d4b3f219013693e48a20e0a13a059bc4fe765c89cbaebf8a83ee403d",
+    "descriptive_300.json": "47a1eef4025a8d59d06d8ac679f5cf6ef55b84c30453ded214dcd3c1ffcaa822"
+  }
+}
